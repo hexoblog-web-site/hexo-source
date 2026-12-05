@@ -1,0 +1,30 @@
+# 依赖与构建产物
+node_modules/
+public/
+db.json
+
+# 本地缓存 / 备份 / 临时文件
+.mint-cache/
+.backup-css/
+.backup-posts/
+.css-backup/
+.cover-backup/
+.workbuddy/
+*.bak
+*.before-*
+.m1.png
+.m2.png
+.t1.png
+.vw.out
+.vw.png
+m2.png
+.viminfo
+
+# 环境变量（可能含密钥）
+.env
+.env.*
+
+# 编辑器 / 系统
+.DS_Store
+Thumbs.db
+desktop.ini
