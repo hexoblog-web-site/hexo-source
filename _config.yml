@@ -8,6 +8,9 @@ subtitle: ''
 description: 'Hexo 主题魔改教程与建站知识汇总'
 keywords: 'Hexo, anzhiyu, 主题魔改, 博客建站'
 author: '数学动画引擎'
+# 站点头像：此处的值优先于主题 _config.yml 的 avatar / author_card.avatar。
+# 全站只有这一处来源（导航、侧栏、文章页、中控台、SEO/JSON-LD 都读它）。
+avatar: /images/avatar.jpg
 language: 'zh-CN'
 timezone: 'Asia/Shanghai'
 

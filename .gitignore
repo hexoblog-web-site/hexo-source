@@ -20,6 +20,15 @@ db.json
 m2.png
 .viminfo
 
+# 参考主题（本地对照用，不属于本站源码）
+themes/butterfly/
+themes/anzhiyu/
+
+# 重命名 / 取图等一次性工作目录
+.rename-backup/
+.icon-work/
+__pycache__/
+
 # 环境变量（可能含密钥）
 .env
 .env.*
