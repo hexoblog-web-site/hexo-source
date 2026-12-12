@@ -37,3 +37,15 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# 内容替换期的备份目录（本地留存，不入库）
+source/_posts1/
+source/_posts_bak_*/
+source/_uploads_bak_*/
+source/uploads/_bak/
+_multiconfig.yml
+
+# 部署产物与日志
+.deploy_git/
+_deploy_build.log
+_deploy_push.log

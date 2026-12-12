@@ -3,10 +3,10 @@
 ## Source: https://github.com/hexojs/hexo/
 
 # Site
-title: 'Hexo魔改笔记'
+title: 'Manim边学边做'
 subtitle: ''
-description: 'Hexo 主题魔改教程与建站知识汇总'
-keywords: 'Hexo, anzhiyu, 主题魔改, 博客建站'
+description: 'Manim边学边做是一套 Manim 中文动画教程，用 Python 把数学画成动画。从环境搭建、Scene 与 Mobject、文字与 LaTeX 公式、updater 联动，到函数曲线、几何变换与三维相机，逐篇讲透一个具体问题；每篇配可运行的 Python 源码、演示视频和封面图，跟着做就能复现。'
+keywords: 'Manim,Manim教程,Manim中文教程,ManimCE,Manim边学边做,Python数学动画,数学可视化,数学动画制作,LaTeX公式动画,几何动画,函数图像动画,updater,Manim源码,Manim视频教程'
 author: '数学动画引擎'
 # 站点头像：此处的值优先于主题 _config.yml 的 avatar / author_card.avatar。
 # 全站只有这一处来源（导航、侧栏、文章页、中控台、SEO/JSON-LD 都读它）。
@@ -16,7 +16,7 @@ timezone: 'Asia/Shanghai'
 
 # URL
 ## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
-url: https://www.laoblog.dpdns.org
+url: https://www.manimblog.cn
 permalink: articles/:abbrlink.html
 permalink_defaults:
 pretty_urls:
